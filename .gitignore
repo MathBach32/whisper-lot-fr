@@ -1,0 +1,24 @@
+# --- Données personnelles : ne doivent JAMAIS être publiées ------------------
+# Ce dépôt ne contient que l'outil. Les enregistrements et leurs transcriptions
+# restent sur la machine de l'utilisateur.
+*.ogg
+*.opus
+*.m4a
+*.mp3
+*.wav
+*.aac
+*.flac
+transcription_*.txt
+donnees-locales/
+
+# --- Python ------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+whisper-env/
+
+# --- Divers ------------------------------------------------------------------
+*.log
+*~
+.DS_Store

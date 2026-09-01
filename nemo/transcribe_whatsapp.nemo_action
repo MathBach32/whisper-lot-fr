@@ -1,0 +1,7 @@
+[Nemo Action]
+Name=Transcrire le lot (Whisper)
+Comment=Transcrit les notes vocales sélectionnées en un seul fichier texte, copié dans le presse-papier
+Exec=transcribe_whatsapp.sh %F
+Icon-Name=audio-input-microphone
+Selection=m
+Extensions=ogg;opus;m4a;mp3;wav;aac;flac;
