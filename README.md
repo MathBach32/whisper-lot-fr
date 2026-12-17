@@ -172,3 +172,11 @@ GNU General Public License v3.0 ou ultérieure — voir [LICENSE](LICENSE).
 
 Ce projet s'appuie sur [faster-whisper](https://github.com/SYSTRAN/faster-whisper)
 (MIT) et sur les modèles Whisper d'OpenAI (MIT).
+
+## Où vit ce dépôt
+
+Sur le GitLab du VPS, joignable par le tailnet seulement :
+`https://gitlab.tail12ff9b.ts.net/MathBach32/whisper-lot-fr` (`origin`). GitHub n'en garde qu'un miroir, que GitLab
+pousse seul : ne jamais y pousser ni y ouvrir de PR.
+
+Bascule faite le 17/12/2026 à 17 h 13, miroir n° 31.
